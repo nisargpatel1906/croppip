@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "tsc --noEmit && vite build && vite build --config vite.content.config.ts",
+    "zip": "npm run build && node -e \"const fs=require('fs'),cp=require('child_process');fs.mkdirSync('release',{recursive:true});const out='release/croppip-v1.0.0.zip';if(fs.existsSync(out))fs.unlinkSync(out);cp.execFileSync('powershell',['-NoProfile','-Command','Compress-Archive -Path dist\\\\* -DestinationPath release/croppip-v1.0.0.zip -Force'],{stdio:'inherit'});\"",
     "test": "vitest run",
     "test:watch": "vitest"
   },

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CropPiP — Cropped Picture-in-Picture</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #111113;
+        color: rgba(255, 255, 255, 0.92);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 40px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand h1 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      nav a {
+        color: rgba(235, 235, 245, 0.72);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        margin-left: 18px;
+      }
+      nav a:hover { color: #ffffff; }
+      .hero {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 22px;
+        padding: 34px 30px;
+        margin-bottom: 28px;
+      }
+      .hero h2 {
+        margin: 0 0 12px;
+        font-size: 32px;
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+      }
+      .hero p {
+        margin: 0 0 22px;
+        font-size: 16px;
+        color: rgba(235, 235, 245, 0.75);
+        max-width: 620px;
+      }
+      .cta {
+        display: inline-block;
+        background: #0a84ff;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 11px 18px;
+        border-radius: 12px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 14px;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.045);
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        border-radius: 16px;
+        padding: 18px 20px;
+      }
+      .card h3 {
+        margin: 0 0 6px;
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .card p {
+        margin: 0;
+        font-size: 13.5px;
+        color: rgba(235, 235, 245, 0.68);
+      }
+      footer {
+        margin-top: 44px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 13px;
+        color: rgba(235, 235, 245, 0.55);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      footer a { color: #0a84ff; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+            <rect x="4" y="4" width="120" height="120" rx="28" fill="#222224" stroke="rgba(255,255,255,0.18)" stroke-width="3"/>
+            <rect x="20" y="27" width="82" height="56" rx="10" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="7"/>
+            <rect x="54" y="53" width="54" height="42" rx="9" fill="#ffffff"/>
+            <path d="M47 64 V46 H65 M97 46 H115 V64 M115 84 V102 H97 M65 102 H47 V84" fill="none" stroke="#0a84ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h1>CropPiP</h1>
+        </div>
+        <nav>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://github.com/nisargpatel1906/croppip" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <h2>Watch only the part of the video you care about.</h2>
+        <p>
+          CropPiP lets you pop out any HTML5 streaming video into an always-on-top
+          Picture-in-Picture window cropped to any custom region, split half, or aspect ratio.
+        </p>
+        <a class="cta" href="./privacy.html">Read Privacy Policy</a>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>Works Everywhere</h3>
+          <p>Uses Document PiP CSS viewport cropping on top-level players (including DRM streams) and Canvas fallback on embedded iframes.</p>
+        </div>
+        <div class="card">
+          <h3>Live In-PiP Re-Crop</h3>
+          <p>Adjust your crop box, zoom, pan, flip, rotate, or switch saved site slots directly inside the floating PiP window.</p>
+        </div>
+        <div class="card">
+          <h3>100% Local &amp; Private</h3>
+          <p>Zero tracking, zero analytics, and zero external servers. Your crop presets stay locally on your device.</p>
+        </div>
+      </section>
+
+      <footer>
+        <span>CropPiP Browser Extension</span>
+        <a href="./privacy.html">Privacy Policy</a>
+      </footer>
+    </div>
+  </body>
+</html>

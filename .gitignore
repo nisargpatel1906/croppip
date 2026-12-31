@@ -1,8 +1,10 @@
 # Dependencies
 node_modules/
 
-# Build output (re-generated via `npm run build`)
+# Build & Store release outputs (re-generated via `npm run build` / `npm run zip`)
 dist/
+release/
+store-assets/
 
 # Environment & secrets
 .env

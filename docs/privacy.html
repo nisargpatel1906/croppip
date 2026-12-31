@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — CropPiP</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #111113;
+        color: rgba(255, 255, 255, 0.9);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+      a { color: #0a84ff; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+      .meta { color: rgba(235, 235, 245, 0.55); font-size: 13px; margin-bottom: 28px; }
+      h2 { margin: 28px 0 8px; font-size: 18px; }
+      p, li { color: rgba(235, 235, 245, 0.78); font-size: 15px; }
+      ul { padding-left: 20px; }
+      code {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 13.5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <p><a href="./index.html">&larr; Back to CropPiP</a></p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 31, 2026</p>
+
+      <p>
+        CropPiP is a browser extension that lets users crop and pop out HTML5 videos into a
+        Picture-in-Picture window. We respect your privacy and do not collect, transmit, sell,
+        or share any personal data or browsing history.
+      </p>
+
+      <h2>Data Stored Locally</h2>
+      <ul>
+        <li>
+          <strong>Site Crop Preferences &amp; Named Slots:</strong> Normalized crop coordinates and
+          custom slot names are saved strictly on your local device using
+          <code>chrome.storage.local</code>.
+        </li>
+        <li>
+          <strong>Active Tab Inspection:</strong> Only when you click the extension icon, press
+          <code>Alt+P</code>, or select the right-click context menu does CropPiP inspect the
+          active tab's frames to locate video elements and display the crop selector.
+        </li>
+      </ul>
+
+      <h2>Data We Never Collect</h2>
+      <ul>
+        <li>No analytics, telemetry, or tracking SDKs</li>
+        <li>No external network requests or remote servers</li>
+        <li>No browsing history, search queries, or account credentials</li>
+      </ul>
+
+      <h2>Managing or Deleting Your Data</h2>
+      <p>
+        You can delete saved crop settings at any time by clicking <strong>Reset</strong> in the
+        CropPiP popup, removing individual saved slots, or uninstalling the extension.
+      </p>
+    </main>
+  </body>
+</html>
