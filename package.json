@@ -1,0 +1,21 @@
+{
+  "name": "croppip-extension",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Chromium Manifest V3 extension for cropped Picture-in-Picture on any streaming platform.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build && vite build --config vite.content.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.290",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}

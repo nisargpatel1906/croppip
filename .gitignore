@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output (re-generated via `npm run build`)
+dist/
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# Extension signing keys & packaged archives
+*.pem
+*.crx
+*.zip
+
+# Logs, caches & test artifacts
+*.log
+npm-debug.log*
+coverage/
+.vitest/
+tests/
+vitest.config.ts
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
